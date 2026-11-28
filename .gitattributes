@@ -1,0 +1,7 @@
+# Hashed and seeded files must stay byte-exact on every OS.
+*.db binary
+*.csv -text
+*.txt -text
+*.json -text
+*.pbix binary
+*.xlsx binary
