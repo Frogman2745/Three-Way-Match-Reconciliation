@@ -1,0 +1,40 @@
+1. CLEAN BASELINE - correct-logic exceptions (all must be 0)
+   duplicate_invoices     0
+   billed_gt_received     0
+   uom_mismatch           0
+   receipt_vs_manifest    0
+   load_over_capacity     0
+   received_without_po    0
+   date_order             0
+   running_balance        0
+   manifests              0
+   orphan_loads           0
+   statuses               0
+   price                  0
+   rollforward: worst |variance| / noise bound = 0.49 (must be <= 1)
+   rollforward: clean months outside the approved +/-1%-of-throughput rule = 1 of 131  (measurement noise only; see the hint given to the analyst)
+   lowest clean running book balance = 0.0 conc gal (must be > -5)
+
+2. DIFF - clean vs dirty rows must equal the logged row changes
+   differing rows 390, logged 390, unlogged 0, logged-but-unchanged 0
+
+3. DETECTABILITY - every ROOT caught by correct logic on the dirty DB
+   BILLED_GT_RECEIVED           15/15
+   DATE_ORDER_VIOLATION         16/16
+   DUPLICATE_INVOICE            12/12
+   MISSING_TRUNCATED_MANIFEST   23/23
+   OFF_BY_A_DIGIT               20/20
+   ORPHANED_LOAD                17/17
+   PRICE_NE_CONTRACT            19/19
+   RECEIVED_WITHOUT_PO          11/11
+   STALE_INCONSISTENT_STATUS    26/26
+   UNRECORDED_INVENTORY_LOSS    6/6
+   UOM_MISMATCH                 15/15
+
+4. EXPLAINED - every correct-logic exception on the dirty DB is a logged ROOT/SYMPTOM
+   unexplained exceptions: 0
+
+5. TRAPS - live trap rows must not be in the row-change log
+   live traps 895, touched by injection 0, superseded 78
+
+RESULT: PASS

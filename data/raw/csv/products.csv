@@ -1,0 +1,4 @@
+product_id,product_code,product_name,lb_per_gal,water_gal_per_conc_gal,is_active
+1,RX-100,RX-100 Liquid Concentrate,11.2,5,1
+2,RX-200,RX-200 Liquid Concentrate,10.8,4.5,1
+3,RX-HV,RX-HV High-Viscosity Concentrate,11.6,6,1
