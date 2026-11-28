@@ -1,0 +1,7 @@
+base_id,base_code,base_name,region,conc_capacity_gal,is_active
+1,KVB,Kestrel Valley Air Tanker Base,NORTH,18000,1
+2,IWF,Ironwood Flats Air Tanker Base,NORTH,30000,1
+3,SBR,Sable Ridge Air Tanker Base,CENTRAL,15000,1
+4,JNH,Juniper Hollow Air Tanker Base,CENTRAL,16000,1
+5,TMP,Tamarack Point Air Tanker Base,SOUTH,40000,1
+6,OHM,Owlhead Mesa Air Tanker Base,SOUTH,23000,1

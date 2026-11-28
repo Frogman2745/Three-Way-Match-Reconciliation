@@ -1,0 +1,16 @@
+measure,expected_value_no_slicers
+Exceptions,200
+Flagged Records,191
+Records Tested,43020
+Exception Rate,0.0046
+Invoice Lines,766
+Matched Lines,686
+Match Rate (lines),0.8956
+Match Rate ($),0.881
+"Exposure (per record, no double count)",372936.14
+Exposure (naive SUM across rules - do not report),372936.14
+Open Exceptions,200
+Avg Detection Lag (days),246.8
+Inventory Periods,131
+Periods Flagged,32
+Net Inventory Variance (gal),-153492.88

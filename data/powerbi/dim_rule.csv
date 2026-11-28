@@ -1,0 +1,13 @@
+rule_code,rule_name,default_severity,description,rule_family,written_by,exposure_basis
+REC_NO_PO,Receipt without linked PO,2,A posted receipt has no linked purchase order line.,Three-way match,Human,Not quantified
+DUP_INVOICE,Suspected duplicate invoice,2,A non-void invoice repeats a supplier invoice number or the same delivery bill.,Three-way match,AI-assisted,Cash already paid
+BILLED_GT_RECEIVED,Billed quantity exceeds accepted receipt,2,Invoice line crosses the received quantity threshold; missing or nonstandard receipts require review.,Three-way match,AI-generated,Estimated overbill (cause unverified)
+UNIT_LABEL_MISMATCH,Suspected invoice unit label mismatch,2,Raw billed and received quantities agree but different units yield a material converted difference.,Three-way match,AI-generated,Not quantified
+DIGIT_QTY_REVIEW,Implausible quantity scale,2,Receipt-to-manifest decimal shift candidate or load exceeding aircraft capacity; not proof of a typo.,Inventory,AI-generated,Not quantified
+PRICE_VS_CONTRACT,Price differs from governing contract,2,Invoice unit price exceeds approved tolerance from receipt-date contract or fixed-price PO.,Three-way match,AI-generated,Price variance x quantity
+DATE_ORDER_REVIEW,Date ordering inconsistency,3,A recorded transaction precedes its prerequisite; source dates and late entry require investigation.,Data quality,AI-generated,Not quantified
+MANIFEST_INCOMPLETE,Missing or incomplete manifest,3,Noncancelled shipment lacks a manifest or required vendor document fields.,Data quality,AI-generated,Not quantified
+ORPHAN_LOAD_TAIL,Load with unmatched aircraft identifier,3,Active loading record has no matching aircraft after normalizing case and separators.,Data quality,AI-generated,Not quantified
+INVALID_STATUS,Unrecognized raw status code,3,Raw case-sensitive status has no exact reference-table match.,Data quality,AI-generated,Not quantified
+NEGATIVE_STOCK,Pooled inventory becomes negative,2,First completed load crossing below minus five concentrate gallons since a physical count.,Inventory,AI-generated,Not quantified
+ROLL_FORWARD_GAP,Physical count differs from expected stock,2,Closing count variance exceeds one percent of accepted throughput.,Inventory,AI-generated,Not quantified

@@ -1,0 +1,22 @@
+error_type,population,population_n,target_rate,injected
+UNRECORDED_INVENTORY_LOSS,fixed count,48,,6
+RECEIVED_WITHOUT_PO,posted receipts,756,0.015,11
+DATE_ORDER_VIOLATION/load_before_any_receipt,fixed count,10,,4
+OFF_BY_DIGIT/receipt,posted receipts,756,0.01,8
+UOM_MISMATCH/receipt,posted receipts,756,0.01,8
+BILLED_GT_RECEIVED,invoice lines,748,0.02,15
+UOM_MISMATCH/invoice_line,invoice lines,748,0.01,7
+PRICE_NE_CONTRACT,invoice lines,748,0.025,19
+DUPLICATE_INVOICE,invoices (type INVOICE),598,0.02,12
+DATE_ORDER_VIOLATION/po_dated_after_receipt,fixed count,156,,4
+DATE_ORDER_VIOLATION/invoice_before_receipt,fixed count,473,,4
+DATE_ORDER_VIOLATION/payment_before_invoice,fixed count,433,,4
+MISSING_TRUNCATED_MANIFEST,delivered shipments,756,0.03,23
+ORPHANED_LOAD,completed loads,8330,0.002,17
+OFF_BY_DIGIT/load,completed loads,8330,0.0015,12
+STALE_INCONSISTENT_STATUS/invalid_code,fixed count,,,12
+STALE_INCONSISTENT_STATUS/po_closed_with_open_line,fixed count,,,3
+STALE_INCONSISTENT_STATUS/paid_without_payment,fixed count,,,3
+STALE_INCONSISTENT_STATUS/paid_but_status_approved,fixed count,,,3
+STALE_INCONSISTENT_STATUS/out_of_service_but_loaded,fixed count,,,3
+STALE_INCONSISTENT_STATUS/status_not_updated,fixed count,,,2

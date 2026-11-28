@@ -1,0 +1,23 @@
+entity_name,status_code,description,is_terminal
+PO,OPEN,Ordered; receiving not complete,0
+PO,CLOSED,All lines received,1
+PO,CANCELLED,Order cancelled,1
+SHIPMENT,IN_TRANSIT,"Shipped, not yet received",0
+SHIPMENT,DELIVERED,Received at base,1
+SHIPMENT,CANCELLED,Shipment cancelled,1
+RECEIPT,POSTED,Receipt posted to inventory,1
+RECEIPT,REVERSED,Receipt reversed (entry error); excluded from inventory,1
+LOAD,COMPLETED,Load delivered to aircraft,1
+LOAD,CANCELLED,Ticket voided; nothing loaded,1
+INVOICE,RECEIVED,"Received by AP, not yet approved",0
+INVOICE,APPROVED,Approved for payment,0
+INVOICE,ON_HOLD,Payment held pending review,0
+INVOICE,PAID,Paid in full,1
+INVOICE,VOID,Voided,1
+AIRCRAFT,AVAILABLE,Available for dispatch,0
+AIRCRAFT,ASSIGNED,Assigned to incident,0
+AIRCRAFT,OUT_OF_SERVICE,Unavailable (maintenance),0
+EXCEPTION,OPEN,Not yet reviewed,0
+EXCEPTION,IN_REVIEW,Under review,0
+EXCEPTION,RESOLVED,Confirmed and corrected,1
+EXCEPTION,FALSE_POSITIVE,Not an error,1

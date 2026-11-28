@@ -1,0 +1,25 @@
+source_table,raw_value_bracketed,raw_value,is_valid,records
+aircraft,[AVAILABLE],AVAILABLE,1,17
+aircraft,[OUT_OF_SERVICE],OUT_OF_SERVICE,1,5
+aircraft,[ASSIGNED],ASSIGNED,1,3
+invoices,[PAID],PAID,1,530
+invoices,[APPROVED],APPROVED,1,82
+invoices,[RECEIVED],RECEIVED,1,10
+invoices,[paid],paid,0,1
+invoices,[Paid],Paid,0,1
+invoices,[PD],PD,0,1
+invoices,[PAID ],PAID ,0,1
+loading_records,[COMPLETED],COMPLETED,1,8327
+loading_records,[CANCELLED],CANCELLED,1,123
+loading_records,[completed],completed,0,1
+loading_records,[Completed],Completed,0,1
+loading_records,[COMPLETE],COMPLETE,0,1
+purchase_orders,[CLOSED],CLOSED,1,310
+purchase_orders,[Closed],Closed,0,1
+purchase_orders,[CLSD],CLSD,0,1
+purchase_orders,[CLOSED ],CLOSED ,0,1
+receipts,[POSTED],POSTED,1,765
+receipts,[REVERSED],REVERSED,1,5
+receipts,[Posted],Posted,0,1
+receipts,[POST],POST,0,1
+shipments,[DELIVERED],DELIVERED,1,767

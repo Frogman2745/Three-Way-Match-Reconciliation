@@ -1,0 +1,235 @@
+{
+  "findings": 200,
+  "distinct_records": 191,
+  "classification": {
+    "TP_ROOT": 132,
+    "TP_SYMPTOM": 60,
+    "FP_MISATTRIBUTED": 2,
+    "FP_TRAP": 5,
+    "FP_UNEXPLAINED": 1
+  },
+  "injected_errors": 180,
+  "precision_lenient": 0.96,
+  "precision_strict": 0.66,
+  "recall_lenient": 0.8444,
+  "recall_strict": 0.7,
+  "recall_intended_rule": 0.7611,
+  "f1_lenient": 0.8985,
+  "by_rule": {
+    "BILLED_GT_RECEIVED": {
+      "n": 28,
+      "tp": 26,
+      "tp_root": 17,
+      "fp_trap": 0,
+      "fp_misattributed": 2,
+      "fp_unexplained": 0,
+      "provenance": "ai_generated"
+    },
+    "DATE_ORDER_REVIEW": {
+      "n": 4,
+      "tp": 4,
+      "tp_root": 4,
+      "fp_trap": 0,
+      "fp_misattributed": 0,
+      "fp_unexplained": 0,
+      "provenance": "ai_generated"
+    },
+    "DIGIT_QTY_REVIEW": {
+      "n": 15,
+      "tp": 15,
+      "tp_root": 15,
+      "fp_trap": 0,
+      "fp_misattributed": 0,
+      "fp_unexplained": 0,
+      "provenance": "ai_generated"
+    },
+    "DUP_INVOICE": {
+      "n": 12,
+      "tp": 12,
+      "tp_root": 12,
+      "fp_trap": 0,
+      "fp_misattributed": 0,
+      "fp_unexplained": 0,
+      "provenance": "ai_assisted"
+    },
+    "INVALID_STATUS": {
+      "n": 12,
+      "tp": 12,
+      "tp_root": 12,
+      "fp_trap": 0,
+      "fp_misattributed": 0,
+      "fp_unexplained": 0,
+      "provenance": "ai_generated"
+    },
+    "MANIFEST_INCOMPLETE": {
+      "n": 28,
+      "tp": 28,
+      "tp_root": 13,
+      "fp_trap": 0,
+      "fp_misattributed": 0,
+      "fp_unexplained": 0,
+      "provenance": "ai_generated"
+    },
+    "NEGATIVE_STOCK": {
+      "n": 10,
+      "tp": 10,
+      "tp_root": 2,
+      "fp_trap": 0,
+      "fp_misattributed": 0,
+      "fp_unexplained": 0,
+      "provenance": "ai_generated"
+    },
+    "ORPHAN_LOAD_TAIL": {
+      "n": 11,
+      "tp": 11,
+      "tp_root": 11,
+      "fp_trap": 0,
+      "fp_misattributed": 0,
+      "fp_unexplained": 0,
+      "provenance": "ai_generated"
+    },
+    "PRICE_VS_CONTRACT": {
+      "n": 29,
+      "tp": 24,
+      "tp_root": 24,
+      "fp_trap": 5,
+      "fp_misattributed": 0,
+      "fp_unexplained": 0,
+      "provenance": "ai_generated"
+    },
+    "REC_NO_PO": {
+      "n": 11,
+      "tp": 11,
+      "tp_root": 11,
+      "fp_trap": 0,
+      "fp_misattributed": 0,
+      "fp_unexplained": 0,
+      "provenance": "human"
+    },
+    "ROLL_FORWARD_GAP": {
+      "n": 32,
+      "tp": 31,
+      "tp_root": 6,
+      "fp_trap": 0,
+      "fp_misattributed": 0,
+      "fp_unexplained": 1,
+      "provenance": "ai_generated"
+    },
+    "UNIT_LABEL_MISMATCH": {
+      "n": 8,
+      "tp": 8,
+      "tp_root": 5,
+      "fp_trap": 0,
+      "fp_misattributed": 0,
+      "fp_unexplained": 0,
+      "provenance": "ai_generated"
+    }
+  },
+  "by_error_type": {
+    "BILLED_GT_RECEIVED": {
+      "injected": 15,
+      "detected_lenient": 15,
+      "detected_strict": 15,
+      "detected_intended": 15,
+      "dollar_impact": 14157.1,
+      "dollar_impact_detected": 14157.1
+    },
+    "DATE_ORDER_VIOLATION": {
+      "injected": 16,
+      "detected_lenient": 5,
+      "detected_strict": 5,
+      "detected_intended": 5,
+      "dollar_impact": 0.0,
+      "dollar_impact_detected": 0.0
+    },
+    "DUPLICATE_INVOICE": {
+      "injected": 12,
+      "detected_lenient": 12,
+      "detected_strict": 12,
+      "detected_intended": 12,
+      "dollar_impact": 141700.75,
+      "dollar_impact_detected": 141700.75
+    },
+    "MISSING_TRUNCATED_MANIFEST": {
+      "injected": 23,
+      "detected_lenient": 23,
+      "detected_strict": 13,
+      "detected_intended": 23,
+      "dollar_impact": 0.0,
+      "dollar_impact_detected": 0.0
+    },
+    "OFF_BY_A_DIGIT": {
+      "injected": 20,
+      "detected_lenient": 20,
+      "detected_strict": 15,
+      "detected_intended": 15,
+      "dollar_impact": 0.0,
+      "dollar_impact_detected": 0.0
+    },
+    "ORPHANED_LOAD": {
+      "injected": 17,
+      "detected_lenient": 14,
+      "detected_strict": 11,
+      "detected_intended": 11,
+      "dollar_impact": 0.0,
+      "dollar_impact_detected": 0.0
+    },
+    "PRICE_NE_CONTRACT": {
+      "injected": 19,
+      "detected_lenient": 19,
+      "detected_strict": 19,
+      "detected_intended": 19,
+      "dollar_impact": 9140.5,
+      "dollar_impact_detected": 9140.5
+    },
+    "RECEIVED_WITHOUT_PO": {
+      "injected": 11,
+      "detected_lenient": 11,
+      "detected_strict": 11,
+      "detected_intended": 11,
+      "dollar_impact": 65935.5,
+      "dollar_impact_detected": 65935.5
+    },
+    "STALE_INCONSISTENT_STATUS": {
+      "injected": 26,
+      "detected_lenient": 12,
+      "detected_strict": 12,
+      "detected_intended": 12,
+      "dollar_impact": 29992.5,
+      "dollar_impact_detected": 0.0
+    },
+    "UNRECORDED_INVENTORY_LOSS": {
+      "injected": 6,
+      "detected_lenient": 6,
+      "detected_strict": 6,
+      "detected_intended": 6,
+      "dollar_impact": 21508.97,
+      "dollar_impact_detected": 21508.97
+    },
+    "UOM_MISMATCH": {
+      "injected": 15,
+      "detected_lenient": 15,
+      "detected_strict": 7,
+      "detected_intended": 8,
+      "dollar_impact": 186672.75,
+      "dollar_impact_detected": 186672.75
+    }
+  },
+  "by_provenance": {
+    "human": {
+      "n": 11,
+      "tp": 11,
+      "precision": 1.0
+    },
+    "ai_assisted": {
+      "n": 12,
+      "tp": 12,
+      "precision": 1.0
+    },
+    "ai_generated": {
+      "n": 177,
+      "tp": 169,
+      "precision": 0.9548
+    }
+  }
+}
